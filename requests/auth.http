@@ -1,0 +1,13 @@
+### Register
+Send Request
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{ "email": "alice@example.com", "password": "password123" }
+
+### Login
+Send Request
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{ "email": "alice@example.com", "password": "password123" }
